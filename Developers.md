@@ -28,4 +28,4 @@ Nightly test results are available on Slicer dashboard: [stable](http://slicer.c
 
 # Acknowledgements
 
-This work was supported through CANARIE’s Research Software Program
+This work was supported through CANARIE’s Research Software Program.
